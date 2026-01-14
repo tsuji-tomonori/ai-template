@@ -1,14 +1,14 @@
-# NFR-UX-001 アクセシビリティ（WCAG 2.2 AA相当）
+# NFR-UX-001 エラーメッセージ品質（利用者向け）
 
 ## Snow Card
 - **Requirement ID**: NFR-UX-001
-- **Type**: Non-functional（Usability/Accessibility）
-- **Description（INCOSE形式）**: 本システムは、Web UIを提供する場合、主要画面についてWCAG 2.2 AA相当のアクセシビリティ要件を満たさなければならない。
-- **Rationale**: 多様な利用者が支障なく利用できるようにするため。
-- **Fit Criterion（受入基準/検証）**: 主要画面に対してアクセシビリティ検査（自動＋手動）を実施し、AA相当の不適合が0であることを確認する（テスト＋検査）。
+- **Type**: Non-functional（Usability）
+- **Description（INCOSE形式）**: 本システムは、利用者に提示するエラーについて、原因カテゴリ、利用者が取るべき対応、問い合わせ用識別子を含むメッセージを表示しなければならない。
+- **Rationale**: 利用者の自己解決率を高め、問い合わせコストを低減するため。
+- **Fit Criterion（受入基準/検証）**: 主要エラーシナリオで、メッセージに対応策と問い合わせID（相関ID等）が表示されることを確認する（テスト＋検査）。
 - **Customer Satisfaction**: 4 / 5
-- **Customer Dissatisfaction**: 4 / 5
+- **Customer Dissatisfaction**: 3 / 5
 - **Priority**: Should
-- **Originator**: UX／プロダクト
-- **Supporting Materials**: アクセシビリティ方針、検査結果
-- **Conflicts/Dependencies**: 既存UIコンポーネントの制約と調整が必要。
+- **Originator**: UX／運用
+- **Supporting Materials**: UXライティングガイド、エラー一覧
+- **Conflicts/Dependencies**: ログ相関（NFR-OPS-001）と整合が必要。
